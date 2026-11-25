@@ -31,7 +31,7 @@ export default function RegisterPage() {
           </div>
 
           {/* Quick Info Bar */}
-          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-4">
             <div className="bg-white/80 border border-[#eadfd4] p-4 rounded-xl flex items-center gap-3 shadow-2xs">
               <div className="size-10 rounded-lg bg-[#f4e9dc] grid place-items-center shrink-0">
                 <Calendar className="size-5 text-[#3b0924]" />
@@ -47,8 +47,18 @@ export default function RegisterPage() {
                 <CreditCard className="size-5 text-[#3b0924]" />
               </div>
               <div>
-                <span className="font-mono text-[10px] uppercase text-[#77666a] block">Registration Fee</span>
-                <span className="font-bold text-xs text-[#3b0924]">{conclaveInfo.registrationFee}</span>
+                <span className="font-mono text-[10px] uppercase text-[#77666a] block">Online Registration</span>
+                <span className="font-bold text-xs text-[#3b0924]">{conclaveInfo.registrationFee} / person</span>
+              </div>
+            </div>
+
+            <div className="bg-[#fff8ef] border border-[#d8c2ab] p-4 rounded-xl flex items-center gap-3 shadow-2xs">
+              <div className="size-10 rounded-lg bg-[#3b0924] grid place-items-center shrink-0">
+                <CreditCard className="size-5 text-[#f5d58f]" />
+              </div>
+              <div>
+                <span className="font-mono text-[10px] uppercase text-[#b88e3e] font-bold block">On-Spot Registration</span>
+                <span className="font-bold text-xs text-[#3b0924]">₹ 150 / person</span>
               </div>
             </div>
 
@@ -90,7 +100,7 @@ export default function RegisterPage() {
                       28 NOV 2026
                     </span>
                     <span className="font-mono text-[9px] text-[#b88e3e] font-extrabold tracking-wider">
-                      LAST DATE
+                      ALL EVENTS
                     </span>
                   </div>
                 </div>
@@ -107,11 +117,11 @@ export default function RegisterPage() {
               </span>
             </div>
 
-            <div className="grid grid-cols-1 md:grid-cols-2 gap-5">
-              {/* Fee card */}
+            <div className="grid grid-cols-1 md:grid-cols-3 gap-5">
+              {/* Online Fee card */}
               <div className="bg-white border border-[#eadfd4] rounded-xl p-5 space-y-2 shadow-2xs">
                 <div className="flex items-center justify-between">
-                  <span className="text-xs font-bold text-[#77666a] uppercase tracking-wider">Official Registration Fee</span>
+                  <span className="text-xs font-bold text-[#77666a] uppercase tracking-wider">Online Registration</span>
                   <span className="px-2.5 py-0.5 rounded-md bg-[#3b0924] text-white font-mono font-bold text-xs">
                     ₹ 118
                   </span>
@@ -120,7 +130,26 @@ export default function RegisterPage() {
                   ₹ 118 <span className="font-sans text-xs font-normal text-[#77666a]">/ person</span>
                 </h3>
                 <p className="text-xs text-[#77666a] leading-relaxed">
-                  Grants entry to registered competitions, technical sessions, participant kit, event access, and evaluation. Pay through the designated mode detailed in the Google Form below.
+                  Early online entry for all events. Last date to register is <strong>28 November 2026</strong>. Pay via the official Google Form below.
+                </p>
+              </div>
+
+              {/* On-Spot Registration card */}
+              <div className="bg-white border border-[#b88e3e]/50 rounded-xl p-5 space-y-2 shadow-2xs relative overflow-hidden">
+                <div className="absolute top-0 right-0 bg-[#b88e3e] text-[#fff8ef] text-[9px] font-mono font-bold px-2 py-0.5 rounded-bl-md uppercase">
+                  Available
+                </div>
+                <div className="flex items-center justify-between">
+                  <span className="text-xs font-bold text-[#b88e3e] uppercase tracking-wider">On-Spot Registration</span>
+                  <span className="px-2.5 py-0.5 rounded-md bg-[#3b0924] text-[#f5d58f] font-mono font-bold text-xs">
+                    ₹ 150
+                  </span>
+                </div>
+                <h3 className="font-serif text-2xl font-bold text-[#34252b]">
+                  ₹ 150 <span className="font-sans text-xs font-normal text-[#77666a]">/ person</span>
+                </h3>
+                <p className="text-xs text-[#77666a] leading-relaxed">
+                  On-spot registration is available at the venue desk during conclave days at <strong>₹ 150 per person</strong>. Delegates can walk in directly.
                 </p>
               </div>
 
