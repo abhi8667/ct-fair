@@ -5,6 +5,7 @@ import Link from 'next/link'
 import { usePathname } from 'next/navigation'
 import { ArrowUpRight, Menu, X } from 'lucide-react'
 import { cn } from '@/lib/utils'
+import { TopNoticeBanner } from '@/components/public/top-notice-banner'
 
 export function PublicHeader() {
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false)
@@ -21,6 +22,7 @@ export function PublicHeader() {
 
   return (
     <header className="fixed top-0 left-0 right-0 z-50 bg-[#fff8ef]/95 backdrop-blur-md border-b border-[#eadfd4]">
+      <TopNoticeBanner />
       <div className="max-w-[1400px] mx-auto px-3 sm:px-6 lg:px-10 h-16 sm:h-20 flex items-center justify-between gap-2 sm:gap-4">
         {/* Left: Brand Lockup & Institutional Crests */}
         <div className="flex items-center gap-2 sm:gap-5 shrink-0 min-w-0">

@@ -31,14 +31,15 @@ export default function PublicFAQPage() {
           </div>
 
           {/* Quick Notice Banner */}
-          <div className="bg-white border-l-4 border-[#3b0924] p-6 rounded-r-2xl border-y border-r border-[#eadfd4] flex items-start gap-4 shadow-2xs">
-            <Info className="size-5 text-[#3b0924] shrink-0 mt-0.5" />
+          <div className="bg-white border-l-4 border-[#801b3b] p-6 rounded-r-2xl border-y border-r border-[#eadfd4] flex items-start gap-4 shadow-2xs">
+            <Info className="size-5 text-[#801b3b] shrink-0 mt-0.5" />
             <div className="space-y-1">
-              <h4 className="font-serif text-lg text-[#34252b] font-medium">
-                Official Registration via Google Form (Fee: ₹ 118 online · ₹ 150 on-spot)
+              <h4 className="font-serif text-lg text-[#34252b] font-medium flex items-center gap-2">
+                <span>Official Registration &amp; Accommodation Advisory</span>
+                <span className="text-[10px] font-mono px-2 py-0.5 rounded bg-[#801b3b] text-white uppercase font-bold">Important</span>
               </h4>
               <p className="text-xs text-[#77666a] leading-relaxed">
-                Registrations for all 8 events are managed centrally via our official Google Form at ₹ 118 per person (Last date: 28 November 2026). On-spot registration is also available at the venue desk for ₹ 150 per person. Accommodation for outstation participants is available around ₹ 350.
+                Online registration for all 8 events is ₹ 118 per person via Google Form (Deadline: 28 November 2026). On-spot registration is available at the venue for ₹ 150 per person. <strong>Crucial Notice:</strong> Participants opting for on-the-spot registration will <strong>not be eligible to claim accommodation facilities</strong>. Outstation accommodation (~₹ 350) is reserved exclusively for delegates who register in advance.
               </p>
             </div>
           </div>

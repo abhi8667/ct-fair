@@ -15,6 +15,15 @@ export interface MarqueeAnnouncement {
 
 const DEFAULT_ANNOUNCEMENTS: MarqueeAnnouncement[] = [
   {
+    id: 'spot-reg-no-stay-alert',
+    badge: 'IMPORTANT ADVISORY',
+    badgeVariant: 'urgent',
+    title: 'On-Spot Registrations Not Eligible For Accommodation',
+    detail: 'Participants opting for on-the-spot registration will not be eligible to claim accommodation facilities. Please register in advance.',
+    linkText: 'Register in Advance',
+    href: '/register',
+  },
+  {
     id: 'registration-deadline',
     badge: 'LAST DATE · 28 NOV',
     badgeVariant: 'urgent',
@@ -28,7 +37,7 @@ const DEFAULT_ANNOUNCEMENTS: MarqueeAnnouncement[] = [
     badge: 'ON-SPOT ADMISSION',
     badgeVariant: 'gold',
     title: 'On-Spot Registration Available at ₹ 150 / person',
-    detail: 'Direct walk-in registration available at the venue desk during conclave days.',
+    detail: 'Direct walk-in registration available at venue desk (Note: Accommodation NOT available for on-spot registrants).',
     linkText: 'Fee Details',
     href: '/register',
   },
@@ -95,21 +104,21 @@ export function AnnouncementsMarquee({ items = DEFAULT_ANNOUNCEMENTS }: { items?
   return (
     <div
       aria-label="Important Event Announcements, Deadlines, and Conclave Information"
-      className="relative w-full overflow-hidden bg-[#240616] text-[#fff8ef] border-y border-[#75435c]/60 select-none shadow-xs"
+      className="relative w-full overflow-hidden bg-[#1f0412] text-[#fff8ef] border-y-2 border-[#b88e3e]/40 select-none shadow-md"
     >
       {/* Subtle edge fades to blend smoothly into surrounding layout */}
-      <div className="pointer-events-none absolute left-0 inset-y-0 w-8 sm:w-20 bg-gradient-to-r from-[#240616] via-[#240616]/90 to-transparent z-10" />
-      <div className="pointer-events-none absolute right-0 inset-y-0 w-8 sm:w-20 bg-gradient-to-l from-[#240616] via-[#240616]/90 to-transparent z-10" />
+      <div className="pointer-events-none absolute left-0 inset-y-0 w-8 sm:w-20 bg-gradient-to-r from-[#1f0412] via-[#1f0412]/90 to-transparent z-10" />
+      <div className="pointer-events-none absolute right-0 inset-y-0 w-8 sm:w-20 bg-gradient-to-l from-[#1f0412] via-[#1f0412]/90 to-transparent z-10" />
 
       {/* Marquee ticker track */}
-      <div className="py-2.5 sm:py-3 flex items-center">
+      <div className="py-2.5 sm:py-3.5 flex items-center">
         {/* Left persistent label badge (visible on desktop and mobile) */}
-        <div className="flex items-center gap-1.5 sm:gap-2 pl-3 sm:pl-6 pr-3 sm:pr-4 shrink-0 border-r border-[#75435c]/70 z-20 bg-[#240616] shadow-sm">
-          <span className="relative flex h-2 w-2">
-            <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-[#d8c2ab] opacity-75" />
-            <span className="relative inline-flex rounded-full h-2 w-2 bg-[#d8c2ab]" />
+        <div className="flex items-center gap-1.5 sm:gap-2 pl-3 sm:pl-6 pr-3 sm:pr-4 shrink-0 border-r border-[#75435c]/70 z-20 bg-[#1f0412] shadow-sm">
+          <span className="relative flex h-2.5 w-2.5">
+            <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-[#f5d58f] opacity-80" />
+            <span className="relative inline-flex rounded-full h-2.5 w-2.5 bg-[#f5d58f]" />
           </span>
-          <span className="text-[9px] sm:text-[10px] tracking-[0.18em] sm:tracking-[0.2em] uppercase font-bold text-[#d8c2ab] whitespace-nowrap">
+          <span className="text-[10px] sm:text-[11px] tracking-[0.2em] uppercase font-black text-[#f5d58f] whitespace-nowrap">
             <span className="hidden sm:inline">CONCLAVE </span>BULLETIN
           </span>
         </div>

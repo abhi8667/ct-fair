@@ -30,6 +30,32 @@ export default function RegisterPage() {
             </p>
           </div>
 
+          {/* IMPORTANT ADVISORY BANNER ON REGISTRATION PAGE */}
+          <div className="relative overflow-hidden rounded-2xl bg-gradient-to-r from-[#3b0924] via-[#521331] to-[#3b0924] border-2 border-[#b88e3e] p-5 sm:p-6 text-[#fff8ef] shadow-lg">
+            <div className="absolute top-0 right-0 w-32 h-32 bg-[#b88e3e]/10 rounded-full blur-2xl pointer-events-none" />
+            <div className="relative z-10 flex flex-col sm:flex-row items-start sm:items-center gap-4">
+              <div className="size-12 rounded-xl bg-[#801b3b] border border-[#a82b52] grid place-items-center shrink-0 shadow-inner">
+                <span className="text-2xl">📢</span>
+              </div>
+              <div className="flex-1 space-y-1">
+                <div className="flex items-center gap-2">
+                  <span className="px-2 py-0.5 rounded bg-[#f5d58f] text-[#3b0924] font-mono text-[10px] font-black uppercase tracking-wider">
+                    IMPORTANT ANNOUNCEMENT
+                  </span>
+                  <span className="text-xs text-[#f5d58f] font-mono font-bold tracking-wide">
+                    ACCOMMODATION ELIGIBILITY
+                  </span>
+                </div>
+                <h2 className="font-serif text-xl sm:text-2xl font-bold text-white text-pretty">
+                  On-the-spot registration participants are <span className="text-[#f5d58f] underline decoration-[#b88e3e] underline-offset-4">NOT eligible</span> to claim accommodation facilities.
+                </h2>
+                <p className="text-xs sm:text-sm text-[#eadfd4] leading-relaxed">
+                  Kindly convey this information to your friends and team members who are yet to register, so they can complete their registration in advance to secure lodging.
+                </p>
+              </div>
+            </div>
+          </div>
+
           {/* Quick Info Bar */}
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-4">
             <div className="bg-white/80 border border-[#eadfd4] p-4 rounded-xl flex items-center gap-3 shadow-2xs">
@@ -151,6 +177,11 @@ export default function RegisterPage() {
                 <p className="text-xs text-[#77666a] leading-relaxed">
                   On-spot registration is available at the venue desk during conclave days at <strong>₹ 150 per person</strong>. Delegates can walk in directly.
                 </p>
+                <div className="pt-2 border-t border-[#eadfd4]/60">
+                  <span className="text-[11px] font-bold text-[#801b3b] block">
+                    ⚠️ Note: On-spot registrants are NOT eligible for accommodation.
+                  </span>
+                </div>
               </div>
 
               {/* Accommodation card */}
@@ -165,7 +196,7 @@ export default function RegisterPage() {
                   ~ ₹ 350 <span className="font-sans text-xs font-normal text-[#77666a]">/ person</span>
                 </h3>
                 <p className="text-xs text-[#77666a] leading-relaxed">
-                  Budget hostel / dormitory accommodation arranged for outstation student delegates around ₹ 350. Please indicate requirement in the form or contact our hospitality coordinators.
+                  Budget hostel / dormitory accommodation arranged for outstation student delegates around ₹ 350. <strong>Available only for advance online registrants</strong> (not applicable for on-spot registration).
                 </p>
               </div>
             </div>
