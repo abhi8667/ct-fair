@@ -25,10 +25,10 @@ const DEFAULT_ANNOUNCEMENTS: MarqueeAnnouncement[] = [
   },
   {
     id: 'registration-deadline',
-    badge: 'LAST DATE · 28 NOV',
+    badge: 'CLOSING · 29 NOV',
     badgeVariant: 'urgent',
-    title: 'All Events Registration Closes on 28 Nov 2026',
-    detail: 'Final call to register teams for all 8 national challenges (Online: ₹ 118 / person · On-Spot: ₹ 150 / person).',
+    title: 'Online Registration Closes Tomorrow at 11:59 PM (29 Nov)',
+    detail: 'Final opportunity to register online for all 8 national challenges (Online: ₹ 118 / person · Spot: ₹ 150 / person).',
     linkText: 'Register Now',
     href: '/register',
   },

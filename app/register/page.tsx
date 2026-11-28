@@ -123,7 +123,7 @@ export default function RegisterPage() {
                   </div>
                   <div className="flex items-baseline gap-1.5 mt-0.5">
                     <span className="font-sans font-black text-base text-gradient-flow tracking-tight">
-                      28 NOV 2026
+                      29 NOV · 11:59 PM
                     </span>
                     <span className="font-mono text-[9px] text-[#b88e3e] font-extrabold tracking-wider">
                       ALL EVENTS
@@ -156,7 +156,7 @@ export default function RegisterPage() {
                   ₹ 118 <span className="font-sans text-xs font-normal text-[#77666a]">/ person</span>
                 </h3>
                 <p className="text-xs text-[#77666a] leading-relaxed">
-                  Early online entry for all events. Last date to register is <strong>28 November 2026</strong>. Pay via the official Google Form below.
+                  Early online entry for all events. Online registration closes <strong>tomorrow at 11:59 PM (29 November 2026)</strong>. Pay via the official Google Form below.
                 </p>
               </div>
 

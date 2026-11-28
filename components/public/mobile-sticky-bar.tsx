@@ -34,7 +34,7 @@ export function MobileStickyBar() {
           <div className="flex items-center gap-1.5">
             <span className="size-1.5 rounded-full bg-[#f5d58f] animate-pulse" />
             <span className="font-mono text-[9px] uppercase tracking-wider text-[#eadfd4] font-bold">
-              LAST DATE: <strong className="text-[#f5d58f] font-black">28 NOV</strong>
+              CLOSES: <strong className="text-[#f5d58f] font-black">29 NOV 11:59 PM</strong>
             </span>
           </div>
           <span className="text-xs font-bold text-white truncate">

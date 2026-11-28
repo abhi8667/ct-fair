@@ -49,12 +49,12 @@ export function TopNoticeBanner() {
           </span>
 
           <p className="leading-snug truncate sm:text-clip">
-            <strong className="text-white font-bold">On-Spot Registration &amp; Accommodation Advisory:</strong>{' '}
+            <strong className="text-white font-bold">Registration &amp; Accommodation Advisory:</strong>{' '}
             <span className="text-[#f5d58f] font-semibold">
-              Participants opting for on-the-spot registration will not be eligible to claim accommodation facilities.
+              Online registration closes tomorrow at 11:59 PM (29 Nov).
             </span>{' '}
-            <span className="text-[#eadfd4] hidden md:inline">
-              Kindly register in advance to reserve hostel/dormitory stay.
+            <span className="text-white font-semibold">
+              Participants opting for on-the-spot registration will not be eligible to claim accommodation facilities.
             </span>
           </p>
         </div>
