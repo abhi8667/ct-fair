@@ -29,7 +29,7 @@ export function MobileStickyBar() {
       aria-label="Quick Actions"
       className="fixed bottom-3 inset-x-3 z-40 sm:hidden transition-all duration-300 ease-out animate-in fade-in slide-in-from-bottom-3"
     >
-      <div className="bg-[#240616]/95 backdrop-blur-md border border-[#75435c] text-[#fff8ef] px-3.5 py-2.5 rounded-2xl shadow-[0_12px_36px_rgba(36,6,22,0.65)] flex items-center justify-between gap-2.5">
+      <div className="bg-[#240616]/95 backdrop-blur-md border border-[#75435c] text-[#fff8ef] px-3.5 py-2.5 rounded-2xl shadow-[0_12px_36px_rgba(36,6,22,0.65)] flex items-center justify-between gap-2.5 max-w-md mx-auto">
         <div className="flex flex-col min-w-0 leading-tight">
           <div className="flex items-center gap-1.5">
             <span className="size-1.5 rounded-full bg-[#f5d58f] animate-pulse" />
@@ -37,8 +37,8 @@ export function MobileStickyBar() {
               CLOSES: <strong className="text-[#f5d58f] font-black">29 NOV 11:59 PM</strong>
             </span>
           </div>
-          <span className="text-xs font-bold text-white truncate">
-            ₹ 118 (Spot: ₹ 150) <span className="text-[10px] text-[#eadfd4]/80 font-normal">/ person · Stay ~₹350</span>
+          <span className="text-[11px] font-bold text-white truncate">
+            ₹ 118 (Spot: ₹ 150) <span className="text-[9px] text-[#eadfd4]/80 font-normal">/ person · Stay ~₹350</span>
           </span>
         </div>
 

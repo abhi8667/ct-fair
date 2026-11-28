@@ -56,22 +56,41 @@ export const StrokeText: React.FC<StrokeTextProps> = ({
   const wipeRectRef = useRef<SVGRectElement>(null)
 
   const [box, setBox] = useState<{ x: number; y: number; width: number; height: number } | null>(null)
+  const [responsiveSize, setResponsiveSize] = useState<number>(fontSize)
+
+  useEffect(() => {
+    const handleResize = () => {
+      if (typeof window !== 'undefined') {
+        if (window.innerWidth < 640) {
+          // On mobile, clamp font size so SVG viewBox and letters render crisply without overflow
+          setResponsiveSize(Math.min(fontSize, 40))
+        } else if (window.innerWidth < 1024) {
+          setResponsiveSize(Math.min(fontSize, 52))
+        } else {
+          setResponsiveSize(fontSize)
+        }
+      }
+    }
+    handleResize()
+    window.addEventListener('resize', handleResize)
+    return () => window.removeEventListener('resize', handleResize)
+  }, [fontSize])
 
   const rawId = useId()
   const wipeId = `stroke-text-wipe-${rawId.replace(/[^a-zA-Z0-9_-]/g, '')}`
 
   const characters = useMemo(() => Array.from(String(text ?? '')), [text])
 
-  const dash = Math.max(fontSize * 7, 200)
+  const dash = Math.max(responsiveSize * 7, 200)
 
   const fontStyle = useMemo(
     () => ({
-      fontSize: `${fontSize}px`,
+      fontSize: `${responsiveSize}px`,
       fontWeight,
-      letterSpacing: `${letterSpacing}px`,
+      letterSpacing: responsiveSize < 48 ? '-1px' : `${letterSpacing}px`,
       fontFamily: 'var(--font-sans), sans-serif',
     }),
-    [fontSize, fontWeight, letterSpacing]
+    [responsiveSize, fontWeight, letterSpacing]
   )
 
   useIsomorphicLayoutEffect(() => {
@@ -90,7 +109,7 @@ export const StrokeText: React.FC<StrokeTextProps> = ({
       }
       if (!bbox || !bbox.width) return
 
-      const pad = Math.max(Number(strokeWidth) || 1, fontSize * 0.1)
+      const pad = Math.max(Number(strokeWidth) || 1, responsiveSize * 0.1)
       const next = {
         x: bbox.x - pad,
         y: bbox.y - pad,

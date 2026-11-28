@@ -35,7 +35,7 @@ export default function AccordionGallery({
   expandRatio = 0.52,
   trigger = 'hover',
   className = '',
-  height = 'h-[580px] sm:h-[560px] lg:h-[620px]',
+  height = 'h-[640px] sm:h-[560px] lg:h-[620px]',
 }: AccordionGalleryProps) {
   const [activeIndex, setActiveIndex] = useState<number>(() => {
     if (defaultIndex >= 0 && defaultIndex < items.length) {
@@ -160,18 +160,20 @@ export default function AccordionGallery({
                 </div>
 
                 {/* Mobile: Horizontal bar */}
-                <div className="md:hidden flex items-center justify-between px-4 h-full">
-                  <div className="flex items-center gap-3 pl-8">
-                    <span className="font-serif text-base text-white font-medium">
+                <div className="md:hidden flex items-center justify-between px-3 sm:px-4 h-full bg-[#1d0411]/85 backdrop-blur-xs">
+                  <div className="flex items-center gap-2 pl-7 min-w-0">
+                    <span className="font-serif text-sm sm:text-base text-white font-medium truncate">
                       {item.label}
                     </span>
                     {item.category && (
-                      <span className="font-mono text-[9px] text-[#d8c2ab] uppercase">
-                        [{item.category}]
+                      <span className="shrink-0 font-mono text-[8px] sm:text-[9px] text-[#d8c2ab] uppercase px-1.5 py-0.5 rounded bg-white/10">
+                        {item.category}
                       </span>
                     )}
                   </div>
-                  <span className="font-mono text-[9px] text-white/60">TAP TO EXPAND</span>
+                  <span className="shrink-0 font-mono text-[8px] sm:text-[9px] text-[#f5d58f] font-semibold tracking-wider bg-[#3b0924] px-2 py-0.5 rounded border border-[#75435c]">
+                    TAP TO VIEW
+                  </span>
                 </div>
               </button>
 

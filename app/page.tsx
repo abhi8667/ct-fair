@@ -108,7 +108,7 @@ export default function PublicHomePage() {
         {/* =========================================================================
             1. IMMERSIVE HERO WITH 3D CANVAS & PPT BRANDING
             ========================================================================= */}
-        <section className="relative w-full min-h-[92dvh] lg:min-h-[94dvh] flex flex-col justify-between overflow-hidden bg-[#1d0411] border-b border-[#75435c]/60 select-none">
+        <section className="relative w-full min-h-[92dvh] lg:min-h-[94dvh] flex flex-col justify-between overflow-hidden bg-[#1d0411] border-b border-[#75435c]/60 select-none pb-12 sm:pb-4">
           {/* Background: 3D Stage */}
           <div className="absolute inset-0 z-0 pointer-events-auto">
             <JapaneseTowerLandscape
@@ -148,9 +148,9 @@ export default function PublicHomePage() {
           </div>
 
           {/* Central Architectural Hero Card */}
-          <div className="relative z-10 w-full max-w-[1440px] mx-auto px-3 sm:px-6 lg:px-10 my-auto py-4 sm:py-8 flex flex-col items-start pointer-events-none">
+          <div className="relative z-10 w-full max-w-[1440px] mx-auto px-3 sm:px-6 lg:px-10 my-auto py-2 sm:py-8 flex flex-col items-start pointer-events-none">
             <div className="pointer-events-auto w-full max-w-lg lg:max-w-[480px]">
-              <div className="bg-[#3b0924]/95 backdrop-blur-md p-5 sm:p-7 rounded-2xl sm:rounded-3xl border border-[#75435c] shadow-[0_25px_60px_-15px_rgba(42,5,25,0.7)] space-y-3.5 sm:space-y-4 hover:border-[#d8c2ab]/50 transition-all duration-300">
+              <div className="bg-[#3b0924]/95 backdrop-blur-md p-4 sm:p-7 rounded-2xl sm:rounded-3xl border border-[#75435c] shadow-[0_25px_60px_-15px_rgba(42,5,25,0.7)] space-y-3 sm:space-y-4 hover:border-[#d8c2ab]/50 transition-all duration-300">
                 {/* Institutional Eyebrow */}
                 <div className="flex items-center gap-2">
                   <span className="w-4 sm:w-5 h-0.5 bg-[#d8c2ab]" aria-hidden="true" />
@@ -160,20 +160,20 @@ export default function PublicHomePage() {
                 </div>
 
                 {/* Event Headline */}
-                <h1 className="font-black text-3xl sm:text-5xl lg:text-[50px] tracking-tight text-white leading-[0.95] sm:leading-[0.9] uppercase text-balance">
+                <h1 className="font-black text-2xl xs:text-3xl sm:text-5xl lg:text-[50px] tracking-tight text-white leading-[0.98] sm:leading-[0.9] uppercase text-balance">
                   CONCRETE<br />
                   FAIR <span className="text-[#d8c2ab]">2026</span>
                 </h1>
 
                 {/* Official Tagline & Promise */}
-                <div className="space-y-1.5 border-l-2 border-[#d8c2ab] pl-3 sm:pl-3.5 py-0.5">
-                  <div className="text-[10px] sm:text-[11px] tracking-[0.16em] sm:tracking-[0.18em] text-[#d8c2ab] uppercase font-bold">
+                <div className="space-y-1 sm:space-y-1.5 border-l-2 border-[#d8c2ab] pl-2.5 sm:pl-3.5 py-0.5">
+                  <div className="text-[9px] sm:text-[11px] tracking-[0.16em] sm:tracking-[0.18em] text-[#d8c2ab] uppercase font-bold">
                     WHERE CONCRETE MEETS CREATIVITY
                   </div>
-                  <p className="text-xs sm:text-[13px] font-serif italic text-[#eadfd4] leading-snug text-pretty">
+                  <p className="text-[11px] sm:text-[13px] font-serif italic text-[#eadfd4] leading-snug text-pretty">
                     {conclaveInfo.promise}
                   </p>
-                  <p className="text-[11px] sm:text-xs text-[#eadfd4]/90 leading-relaxed font-sans text-pretty">
+                  <p className="text-[10px] sm:text-xs text-[#eadfd4]/90 leading-relaxed font-sans text-pretty hidden xs:block">
                     A national-level platform organized by the Department of Civil Engineering at RV College of Engineering, in association with the ICI Student Chapter RVCE.
                   </p>
                 </div>
@@ -290,10 +290,10 @@ export default function PublicHomePage() {
         {/* =========================================================================
             2. QUICK NAV & HIGHLIGHTS ROW
             ========================================================================= */}
-        <section className="w-full py-8 px-4 sm:px-6 lg:px-10 border-b border-[#eadfd4] bg-[#fff8ef]">
+        <section className="w-full py-6 sm:py-8 px-3 sm:px-6 lg:px-10 border-b border-[#eadfd4] bg-[#fff8ef]">
           <div className="max-w-[1400px] mx-auto">
             <StaggerEntrance selector=".category-card" stagger={0.06}>
-              <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-4 perspective-1000">
+              <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-3 sm:gap-4 perspective-1000">
                 {/* Card 1 */}
                 <Link
                   href="/events?category=Technical"
@@ -642,20 +642,20 @@ export default function PublicHomePage() {
                 </p>
 
                 {/* 3 Metric Pills */}
-                <div className="grid grid-cols-3 gap-4 pt-3">
-                  <div className="bg-white p-4 rounded-xl border border-[#eadfd4] shadow-2xs">
-                    <span className="font-mono text-[10px] text-[#77666a] uppercase block">PARTICIPANTS</span>
-                    <span className="font-sans font-black text-3xl text-[#3b0924] mt-0.5 block">
+                <div className="grid grid-cols-3 gap-2 sm:gap-4 pt-3">
+                  <div className="bg-white p-2.5 sm:p-4 rounded-xl border border-[#eadfd4] shadow-2xs text-center sm:text-left">
+                    <span className="font-mono text-[9px] sm:text-[10px] text-[#77666a] uppercase block">PARTICIPANTS</span>
+                    <span className="font-sans font-black text-xl sm:text-3xl text-[#3b0924] mt-0.5 block">
                       {conclaveInfo.participantsExpected}
                     </span>
                   </div>
-                  <div className="bg-white p-4 rounded-xl border border-[#eadfd4] shadow-2xs">
-                    <span className="font-mono text-[10px] text-[#77666a] uppercase block">CHALLENGES</span>
-                    <span className="font-sans font-black text-3xl text-[#3b0924] mt-0.5 block">08</span>
+                  <div className="bg-white p-2.5 sm:p-4 rounded-xl border border-[#eadfd4] shadow-2xs text-center sm:text-left">
+                    <span className="font-mono text-[9px] sm:text-[10px] text-[#77666a] uppercase block">CHALLENGES</span>
+                    <span className="font-sans font-black text-xl sm:text-3xl text-[#3b0924] mt-0.5 block">08</span>
                   </div>
-                  <div className="bg-white p-4 rounded-xl border border-[#eadfd4] shadow-2xs">
-                    <span className="font-mono text-[10px] text-[#77666a] uppercase block">EDITION</span>
-                    <span className="font-sans font-black text-3xl text-[#3b0924] mt-0.5 block">
+                  <div className="bg-white p-2.5 sm:p-4 rounded-xl border border-[#eadfd4] shadow-2xs text-center sm:text-left">
+                    <span className="font-mono text-[9px] sm:text-[10px] text-[#77666a] uppercase block">EDITION</span>
+                    <span className="font-sans font-black text-xl sm:text-3xl text-[#3b0924] mt-0.5 block">
                       {conclaveInfo.edition}
                     </span>
                   </div>
