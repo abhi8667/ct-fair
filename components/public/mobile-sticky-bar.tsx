@@ -38,7 +38,7 @@ export function MobileStickyBar() {
             </span>
           </div>
           <span className="text-[11px] font-bold text-white truncate">
-            ₹ 118 (Spot: ₹ 150) <span className="text-[9px] text-[#eadfd4]/80 font-normal">/ person · Stay ~₹350</span>
+            Spot Reg: ₹ 150 <span className="text-[9px] text-[#eadfd4]/80 font-normal">/ person · Stay ~₹350</span>
           </span>
         </div>
 

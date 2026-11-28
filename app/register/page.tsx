@@ -74,7 +74,7 @@ export default function RegisterPage() {
               </div>
               <div>
                 <span className="font-mono text-[10px] uppercase text-[#77666a] block">Online Registration</span>
-                <span className="font-bold text-xs text-[#3b0924]">{conclaveInfo.registrationFee} / person</span>
+                <span className="font-bold text-xs text-[#3b0924]">Open via Form</span>
               </div>
             </div>
 
@@ -144,19 +144,19 @@ export default function RegisterPage() {
             </div>
 
             <div className="grid grid-cols-1 md:grid-cols-3 gap-5">
-              {/* Online Fee card */}
+              {/* Online Registration card */}
               <div className="bg-white border border-[#eadfd4] rounded-xl p-5 space-y-2 shadow-2xs">
                 <div className="flex items-center justify-between">
                   <span className="text-xs font-bold text-[#77666a] uppercase tracking-wider">Online Registration</span>
                   <span className="px-2.5 py-0.5 rounded-md bg-[#3b0924] text-white font-mono font-bold text-xs">
-                    ₹ 118
+                    Via Form
                   </span>
                 </div>
                 <h3 className="font-serif text-2xl font-bold text-[#34252b]">
-                  ₹ 118 <span className="font-sans text-xs font-normal text-[#77666a]">/ person</span>
+                  Advance Entry <span className="font-sans text-xs font-normal text-[#77666a]">/ Google Form</span>
                 </h3>
                 <p className="text-xs text-[#77666a] leading-relaxed">
-                  Early online entry for all events. Online registration closes <strong>tomorrow at 11:59 PM (29 November 2026)</strong>. Pay via the official Google Form below.
+                  Advance online registration for all events. Closes <strong>tomorrow at 11:59 PM (29 November 2026)</strong>. Complete registration via the official Google Form below.
                 </p>
               </div>
 

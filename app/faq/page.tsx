@@ -39,7 +39,7 @@ export default function PublicFAQPage() {
                 <span className="text-[10px] font-mono px-2 py-0.5 rounded bg-[#801b3b] text-white uppercase font-bold">Important</span>
               </h4>
               <p className="text-xs text-[#77666a] leading-relaxed">
-                Online registration for all 8 events is ₹ 118 per person via Google Form (Closes tomorrow at 11:59 PM, 29 November 2026). On-spot registration is available at the venue for ₹ 150 per person. <strong>Crucial Notice:</strong> Participants opting for on-the-spot registration will <strong>not be eligible to claim accommodation facilities</strong>. Outstation accommodation (~₹ 350) is reserved exclusively for delegates who register in advance.
+                Online registration for all 8 events is open via Google Form (Closes tomorrow at 11:59 PM, 29 November 2026). On-spot registration is available at the venue desk for ₹ 150 per person. <strong>Crucial Notice:</strong> Participants opting for on-the-spot registration will <strong>not be eligible to claim accommodation facilities</strong>. Outstation accommodation (~₹ 350) is reserved exclusively for delegates who register in advance.
               </p>
             </div>
           </div>
