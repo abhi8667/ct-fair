@@ -74,7 +74,7 @@ export default function RegisterPage() {
               </div>
               <div>
                 <span className="font-mono text-[10px] uppercase text-[#77666a] block">Online Registration</span>
-                <span className="font-bold text-xs text-[#3b0924]">Open via Form</span>
+                <span className="font-bold text-xs text-[#3b0924]">₹ 150 / person</span>
               </div>
             </div>
 
@@ -123,7 +123,7 @@ export default function RegisterPage() {
                   </div>
                   <div className="flex items-baseline gap-1.5 mt-0.5">
                     <span className="font-sans font-black text-base text-gradient-flow tracking-tight">
-                      29 NOV · 11:59 PM
+                      TODAY · 11:59 AM
                     </span>
                     <span className="font-mono text-[9px] text-[#b88e3e] font-extrabold tracking-wider">
                       ALL EVENTS
@@ -149,14 +149,14 @@ export default function RegisterPage() {
                 <div className="flex items-center justify-between">
                   <span className="text-xs font-bold text-[#77666a] uppercase tracking-wider">Online Registration</span>
                   <span className="px-2.5 py-0.5 rounded-md bg-[#3b0924] text-white font-mono font-bold text-xs">
-                    Via Form
+                    ₹ 150
                   </span>
                 </div>
                 <h3 className="font-serif text-2xl font-bold text-[#34252b]">
-                  Advance Entry <span className="font-sans text-xs font-normal text-[#77666a]">/ Google Form</span>
+                  ₹ 150 <span className="font-sans text-xs font-normal text-[#77666a]">/ person</span>
                 </h3>
                 <p className="text-xs text-[#77666a] leading-relaxed">
-                  Advance online registration for all events. Closes <strong>tomorrow at 11:59 PM (29 November 2026)</strong>. Complete registration via the official Google Form below.
+                  Advance online registration for all events. Closes <strong>today at 11:59 AM (29 November 2026)</strong>. Complete registration via the official Google Form below.
                 </p>
               </div>
 

@@ -264,7 +264,7 @@ export const events: FairEvent[] = [
     venue: 'Audio Visual Auditorium, RVCE',
     status: 'OPEN',
     image: '/images/hero-montage.jpg',
-    description: 'Bring your storytelling and filmmaking skills together to create an engaging 10-minute short film based on the theme. Important Deadlines — Online registration closes: 29 November 2026 (11:59 PM). Short-film submission deadline: 29 November 2026.',
+    description: 'Bring your storytelling and filmmaking skills together to create an engaging 10-minute short film based on the theme. Important Deadlines — Online registration closes: 29 November 2026 (11:59 AM). Short-film submission deadline: 29 November 2026.',
     teamSize: '6–7 participants · 10min short film based on theme',
     coordinator: 'Department of Civil Engineering, RVCE',
     prizes: '₹ 13,000',
@@ -277,7 +277,7 @@ export const events: FairEvent[] = [
     rounds: [
       {
         name: 'Deadlines & Timeline',
-        details: 'Online Registration Deadline: 29 November 2026 (11:59 PM) | Short-Film Submission Deadline: 29 November 2026.',
+        details: 'Online Registration Deadline: 29 November 2026 (11:59 AM) | Short-Film Submission Deadline: 29 November 2026.',
       },
       {
         name: 'Round 1: Screening & Presentation',
@@ -333,8 +333,8 @@ export const conclaveInfo = {
   participantsLegacy: '5,000+',
   dates: '30 NOV & 1 DEC 2026',
   datesFormatted: '30 November & 1 December 2026',
-  registrationFee: 'Online Registration',
-  registrationFeeNote: 'Online Registration via Form · On-spot: ₹ 150 per person',
+  registrationFee: '₹ 150',
+  registrationFeeNote: '₹ 150 per person (Online & On-spot)',
   spotRegistrationFee: '₹ 150',
   spotRegistrationNote: 'On-spot registration available at ₹ 150 per person',
   accommodationFee: '₹ 350',

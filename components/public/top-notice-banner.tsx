@@ -51,7 +51,7 @@ export function TopNoticeBanner() {
           <p className="leading-tight sm:leading-snug truncate sm:text-clip text-[11px] sm:text-xs">
             <strong className="text-white font-bold hidden xs:inline">Registration &amp; Stay:</strong>{' '}
             <span className="text-[#f5d58f] font-semibold">
-              Online closes tomorrow 11:59 PM (29 Nov).
+              Online closes today at 11:59 AM (29 Nov). Fee: ₹ 150 / person.
             </span>{' '}
             <span className="text-white font-semibold hidden md:inline">
               Participants opting for on-the-spot registration will not be eligible to claim accommodation facilities.

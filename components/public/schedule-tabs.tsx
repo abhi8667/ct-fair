@@ -114,9 +114,9 @@ const scheduleItems: ScheduleItem[] = [
     code: 'CF-07',
     title: 'CONflix: Short Film',
     venue: 'Audio Visual Auditorium, RVCE',
-    description: 'Lights. Camera. Creativity! Tell a story that leaves an impact. Teams present a 10min short film based on theme. Deadlines: Registration closes tomorrow 29 Nov 2026 (11:59 PM), film submission by 29 Nov 2026.',
+    description: 'Lights. Camera. Creativity! Tell a story that leaves an impact. Teams present a 10min short film based on theme. Deadlines: Registration closes today 29 Nov 2026 (11:59 AM), film submission by 29 Nov 2026.',
     teamSize: '6–7 participants · 10 mins',
-    rounds: 'Reg Deadline: 29 Nov 2026 (11:59 PM) | Submission: 29 Nov 2026 | Screening: Day 02',
+    rounds: 'Reg Deadline: 29 Nov 2026 (11:59 AM) | Submission: 29 Nov 2026 | Screening: Day 02',
   },
   {
     day: 'day2',

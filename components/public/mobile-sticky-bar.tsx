@@ -34,11 +34,11 @@ export function MobileStickyBar() {
           <div className="flex items-center gap-1.5">
             <span className="size-1.5 rounded-full bg-[#f5d58f] animate-pulse" />
             <span className="font-mono text-[9px] uppercase tracking-wider text-[#eadfd4] font-bold">
-              CLOSES: <strong className="text-[#f5d58f] font-black">29 NOV 11:59 PM</strong>
+              CLOSES: <strong className="text-[#f5d58f] font-black">TODAY 11:59 AM</strong>
             </span>
           </div>
           <span className="text-[11px] font-bold text-white truncate">
-            Spot Reg: ₹ 150 <span className="text-[9px] text-[#eadfd4]/80 font-normal">/ person · Stay ~₹350</span>
+            ₹ 150 / person <span className="text-[9px] text-[#eadfd4]/80 font-normal">· Stay ~₹350</span>
           </span>
         </div>
 

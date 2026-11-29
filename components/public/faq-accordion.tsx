@@ -37,7 +37,7 @@ const faqs: FAQItem[] = [
     code: 'REGISTRATION & FEES',
     question: 'How do participants register and what are the fees?',
     answer:
-      'All registrations are handled centrally via the official Google Form embedded on our Registration page (closing tomorrow at 11:59 PM, 29 November 2026). On-spot registration is also available at the venue for ₹ 150 per person. For outstation participants requiring lodging, accommodation is arranged around ₹ 350 per person for advance online registrants only. Note: Participants opting for on-the-spot registration will not be eligible to claim accommodation facilities.',
+      'All registrations are handled centrally via the official Google Form embedded on our Registration page at ₹ 150 per person (closing today at 11:59 AM, 29 November 2026). On-spot registration is also available at the venue for ₹ 150 per person. For outstation participants requiring lodging, accommodation is arranged around ₹ 350 per person for advance online registrants only. Note: Participants opting for on-the-spot registration will not be eligible to claim accommodation facilities.',
   },
   {
     id: 'f5',
